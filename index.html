@@ -1,2 +1,92 @@
 <!doctype html>
-<html lang="ar" dir="rtl"><meta charset="utf-8"><title>AMAN updates</title><body style="font-family:system-ui,sans-serif;max-width:40rem;margin:3rem auto;padding:0 1rem"><h1>AMAN | ???? ? ?????????</h1><p>????? ????? ????? ????. ??????? ??????? ??? ?????? ?????? ?? ??????? ???????.</p><p><a href="AMAN-Academy-v1.9.2.zip">AMAN-Academy-v1.9.2.zip</a></p></body></html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="dark">
+<title>AMAN | أمان — تحميل التطبيق</title>
+<style>
+  :root { --bg:#0b1220; --card:#111c2e; --line:#1f3350; --txt:#e8eef7; --mut:#9fb3cc; --acc:#2dd4bf; --acc2:#0f766e; }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; padding: 0; }
+  body {
+    background: radial-gradient(1200px 600px at 50% -200px, #12304a 0%, var(--bg) 60%);
+    color: var(--txt);
+    font-family: "Segoe UI", Tahoma, "Noto Sans Arabic", system-ui, -apple-system, sans-serif;
+    line-height: 1.75;
+    min-height: 100vh;
+    padding: 28px 16px 40px;
+  }
+  main { max-width: 760px; margin: 0 auto; }
+  header { text-align: center; margin-bottom: 22px; }
+  .logo { display: inline-block; font-weight: 800; font-size: 1.05rem; letter-spacing: .5px; color: var(--acc); border: 1px solid var(--line); background: rgba(17,28,46,.75); border-radius: 999px; padding: 4px 16px; margin-bottom: 10px; }
+  h1 { font-size: clamp(1.55rem, 5vw, 2.2rem); margin: 8px 0 8px; line-height: 1.35; }
+  .sub { color: var(--mut); margin: 0 auto; max-width: 60ch; font-size: 1rem; }
+  .en { display: block; color: var(--mut); font-size: .9rem; margin-top: 6px; direction: ltr; }
+  .card { background: var(--card); border: 1px solid var(--line); border-radius: 18px; padding: 22px; margin-top: 16px; box-shadow: 0 10px 30px rgba(0,0,0,.25); }
+  .dl { text-align: center; }
+  .ver { color: var(--mut); font-size: .95rem; margin-bottom: 14px; }
+  .btn { display: block; width: 100%; max-width: 420px; margin: 0 auto; background: linear-gradient(180deg, var(--acc) 0%, var(--acc2) 100%); color: #04211d; text-decoration: none; font-weight: 800; font-size: 1.12rem; padding: 15px 20px; border-radius: 14px; box-shadow: 0 8px 22px rgba(45,212,191,.25); transition: transform .12s ease, filter .12s ease; }
+  .btn:hover { filter: brightness(1.06); transform: translateY(-1px); }
+  .btn:active { transform: translateY(0); }
+  .note { color: var(--mut); font-size: .9rem; margin: 12px 0 0; }
+  h2 { font-size: 1.15rem; margin: 0 0 10px; }
+  ol { margin: 0; padding-inline-start: 1.25rem; }
+  ol li { margin: 8px 0; }
+  code { font-family: Consolas, "Cascadia Mono", Menlo, monospace; background: #0a1524; border: 1px solid var(--line); border-radius: 7px; padding: 1px 7px; font-size: .92em; direction: ltr; display: inline-block; }
+  a { color: var(--acc); }
+  .cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); gap: 12px; margin-top: 16px; }
+  .mini { background: var(--card); border: 1px solid var(--line); border-radius: 16px; padding: 16px; }
+  .mini h3 { margin: 0 0 4px; font-size: 1rem; color: var(--acc); }
+  .mini p { margin: 0; color: var(--mut); font-size: .9rem; }
+  footer { text-align: center; color: var(--mut); font-size: .85rem; margin-top: 26px; }
+  .warn { border-inline-start: 3px solid var(--acc); padding-inline-start: 12px; color: var(--mut); font-size: .92rem; margin: 12px 0 0; }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <div class="logo">AMAN | أمان</div>
+    <h1>تعلّم الأمن السيبراني عمليًا</h1>
+    <p class="sub">
+      تطبيق تفاعلي ثنائي اللغة (العربية / English) يعمل على جهازك دون إنترنت: دروس، مختبرات آمنة، اختبارات تكيفية، ومراجعة متباعدة.
+      <span class="en">Offline-first cybersecurity learning studio — Arabic &amp; English.</span>
+    </p>
+  </header>
+
+  <section class="card dl">
+    <div class="ver">الإصدار الحالي: <strong>1.9.2</strong> · Windows / macOS / Linux</div>
+    <a class="btn" href="AMAN-Academy-Windows.zip" download>تحميل AMAN | أمان — الإصدار الكامل</a>
+    <p class="note">ملف ZIP بحجم ~0.6 ميغابايت · يتطلب Python 3.10 أو أحدث · يعمل دون اتصال بالإنترنت.</p>
+  </section>
+
+  <section class="card">
+    <h2>خطوات التشغيل</h2>
+    <ol>
+      <li>حمّل ملف ZIP وفكّ ضغطه في مجلد ثابت على جهازك.</li>
+      <li>ثبّت <a href="https://www.python.org/downloads/">Python 3.10 أو أحدث</a> إن لم يكن مثبتًا (مرة واحدة فقط).</li>
+      <li>على Windows شغّل <code>run.bat</code> · على macOS / Linux شغّل <code>./run.sh</code>.</li>
+      <li>عند أول تشغيل سيظهر <strong>رمز الجهاز</strong>؛ أرسله إلى مالك التطبيق ليرسل لك <strong>مفتاح التشغيل</strong>، ثم الصقه لتفعيل النسخة.</li>
+    </ol>
+    <p class="warn">التحميل متاح للجميع، لكن تشغيل النسخة يتطلب مفتاح تشغيل (v2) خاصًا بكل جهاز يصدره المالك.</p>
+  </section>
+
+  <section class="cards">
+    <div class="mini">
+      <h3>يعمل محليًا</h3>
+      <p>بياناتك وتقدّمك في التعلّم تُحفظ على جهازك فقط.</p>
+    </div>
+    <div class="mini">
+      <h3>تحديثات تلقائية</h3>
+      <p>يتحقق التطبيق من التحديثات الموقّعة عند التشغيل، ولا يثبّت شيئًا دون موافقتك.</p>
+    </div>
+    <div class="mini">
+      <h3>تفعيل بالجهاز</h3>
+      <p>لكل جهاز مفتاح تشغيل خاص به، والتفعيل يتم دون إنترنت.</p>
+    </div>
+  </section>
+
+  <footer>AMAN | أمان — Cybersecurity Learning Studio · v1.9.2</footer>
+</main>
+</body>
+</html>
