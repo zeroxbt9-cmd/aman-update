@@ -3,11 +3,11 @@
   "version": "1.9.2",
   "min_version": "1.9.2",
   "package_url": "https://zeroxbt9-cmd.github.io/aman-update/AMAN-Academy-v1.9.2.zip",
-  "sha256": "361ba68bcbc311e5a8377d34d139d7e410a999e93515cf143b12cc47875b8fd4",
-  "size": 603264,
+  "sha256": "7a96c11f4798067a13386c1f0c6fdbf31427dbe2a4c26db85594c7257c224b19",
+  "size": 603270,
   "notes": "AMAN Academy v1.9.2 - initial release",
-  "created_at": "2026-12-31 07:01:32",
+  "created_at": "2026-12-31 07:12:15",
   "vault_id": "2bdced393a67f4a4",
   "watermark_id": null,
-  "signature": "AMANUP1-SFQ4ZYXO-LCXSR4ZI-37A53HZG-2FQ5UQRX-LOG4ZLWV-2NAFA6VL-24Z3RY2U-LGFLKCHV"
+  "signature": "AMANUP1-U3KFB3RG-TFIMBKGO-A7EJIBWR-K23E64LA-B2MALLT7-BSDA5LR5-2OLYCRK2-IGZZLJP2"
 }
